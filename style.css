@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Основне меню */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #4CAF50;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu > li > a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu > li > a:hover {
+    background-color: #2e7d32;
+}
+
+/* Підменю */
+.submenu {
+    display: none;
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #66bb6a;
+    min-width: 200px;
+}
+
+.submenu li {
+    position: relative;
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.submenu li a:hover {
+    background-color: #388e3c;
+}
+
+/* Показ підменю */
+.menu li:hover > .submenu {
+    display: block;
+}
+
+/* Підменю 3 рівня */
+.submenu .submenu {
+    left: 100%;
+    top: 0;
+}
+/* ===== ГОЛОВНА СТОРІНКА ===== */
+
+.hero {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.login-btn {
+    position: absolute;
+    right: 40px;
+    top: 20px;
+    background-color: #1b5e20;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.address-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.address-box input {
+    width: 350px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px 0 0 10px;
+}
+
+.address-box button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #1b5e20;
+    color: white;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+}
+
+/* СЕКЦІЯ З ІНФОРМАЦІЄЮ */
+
+.info {
+    background-color: #e8f5e9;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.info h1 {
+    font-size: 42px;
+    margin-bottom: 50px;
+    color: #1b5e20;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background-color: #66bb6a;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.highlight {
+    background-color: #66bb6a;
+    padding: 3px 6px;
+    border-radius: 8px;
+}

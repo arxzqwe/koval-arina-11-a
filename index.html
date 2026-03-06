@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>FoodExpress — швидка доставка їжі</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* ===== МЕНЮ ===== */
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #2e7d32;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu > li > a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu > li > a:hover {
+    background-color: #1b5e20;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #66bb6a;
+    min-width: 200px;
+}
+
+.submenu li {
+    position: relative;
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.submenu li a:hover {
+    background-color: #388e3c;
+}
+
+.menu li:hover > .submenu {
+    display: block;
+}
+
+.submenu .submenu {
+    left: 100%;
+    top: 0;
+}
+
+/* ===== ГОЛОВНА СТОРІНКА ===== */
+
+.hero {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.address-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.address-box input {
+    width: 350px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px 0 0 10px;
+}
+
+.address-box button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #1b5e20;
+    color: white;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+}
+
+/* ===== ІНФО СЕКЦІЯ ===== */
+
+.info {
+    background-color: #e8f5e9;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.info h1 {
+    font-size: 42px;
+    margin-bottom: 50px;
+    color: #1b5e20;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background-color: #66bb6a;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.highlight {
+    background-color: #66bb6a;
+    padding: 3px 6px;
+    border-radius: 8px;
+}
+
+</style>
+</head>
+<body>
+
+<h1>FoodExpress — швидка доставка їжі у вашому місті</h1>
+
+<nav>
+    <ul class="menu">
+
+        <li><a href="#">Головна</a></li>
+
+        <li>
+            <a href="#">Меню ▾</a>
+            <ul class="submenu">
+                <li>
+                    <a href="#">Категорії страв ▸</a>
+                    <ul class="submenu">
+                        <li><a href="pizza.html">Піца — від 149 грн</a></li>
+<li><a href="burgers.html">Бургери — від 129 грн</a></li>
+<li><a href="sushi.html">Суші — від 199 грн</a></li>
+<li><a href="salads.html">Салати — від 119 грн</a></li>
+<li><a href="drinks.html">Напої — від 39 грн</a></li>
+<li><a href="desserts.html">Десерти — від 89 грн</a></li>                    </ul>
+                </li>
+                <li>
+                    <a href="#">Сторінка категорії ▸</a>
+                    <ul class="submenu">
+                        <li><a href="filters.html">Фільтри: ціна, рейтинг, кухня</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Зони доставки ▾</a>
+            <ul class="submenu">
+                <li><a href="districts.html">Інтерактивна мапа доставки</a></li>
+                <li>
+                    <a href="#">Список зон ▸</a>
+                    <ul class="submenu">
+                        <li><a href="#">Центр — 30 хв — 40 грн</a></li>
+                        <li><a href="#">Північний район — 40 хв — 50 грн</a></li>
+                        <li><a href="#">Південний район — 45 хв — 60 грн</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Відстеження замовлення ▾</a>
+            <ul class="submenu">
+                <li>
+                    <a href="#">Деталі замовлення ▸</a>
+                    <ul class="submenu">
+                        <li><a href="order-details.html">Склад замовлення</a></li>
+                        <li><a href="address.html">Адреса доставки</a></li>
+                        <li><a href="delivery-time.html">Час прибуття</a></li>
+                        <li><a href="contacts.html">Контактний телефон</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Статус замовлення ▸</a>
+                    <ul class="submenu">
+                        <li><a href="pryinyato.html">Прийнято</a></li>
+                        <li><a href="gotuyetsya.html">Готується</a></li>
+                        <li><a href="v-dorozi.html">В дорозі</a></li>
+                        <li><a href="dostavleno.html">Доставлено</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+    </ul>
+</nav>
+
+<header class="hero">
+    <h2>Замовляйте улюблену їжу з найкращих ресторанів міста з доставкою до 45 хвилин</h2>
+
+    <div class="address-box">
+        <input type="text" placeholder="Введіть адресу доставки (наприклад, вул. Шевченка, 12)">
+        <button>Знайти</button>
+    </div>
+</header>
+
+<section class="info">
+
+    <h1>Доставляємо швидко, смачно та надійно</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="circle"></div>
+            <h3>Найкращі ресторани вашого міста</h3>
+            <p>
+                Ми співпрацюємо з понад 150 перевіреними закладами.
+                Обирайте піцу, суші, бургери, десерти або здорове харчування —
+                <span class="highlight">
+                    все в одному зручному сервісі.
+                </span>
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="circle"></div>
+            <h3>Швидка доставка</h3>
+            <p>
+                Середній час доставки — 30–45 хвилин.
+                Ви можете відстежувати замовлення в режимі реального часу та
+                <span class="highlight">
+                    бачити статус кожного етапу.
+                </span>
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="circle"></div>
+            <h3>Гарантія якості</h3>
+            <p>
+                Ми гарантуємо свіжість продуктів та дотримання стандартів безпеки.
+                Якщо виникнуть питання —
+                <span class="highlight">
+                    наша підтримка працює 24/7.
+                </span>
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer style="background:#2e7d32; color:white; text-align:center; padding:20px; margin-top:40px;">
+    <p>© 2026 FoodExpress. Всі права захищені.</p>
+    <p>Телефон: +38 (099) 123-45-67 | Email: support@foodexpress.ua</p>
+</footer>
+
+</body>
+</html>
